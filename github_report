@@ -1,0 +1,83 @@
+mkdir pixel-quest
+ls
+cd pixel-quest
+pwd
+touch game.txt
+ls
+git init
+git status
+git add game.txt
+git status
+git commit -m "added game file"
+git log
+git remote add origin https://github.com/avielev/pixel-quest.git
+git branch -M main
+git push -u origin main
+git log
+cd ../
+mkdir github_to_local
+ls
+cd github_to_local
+pwd
+git clone https://github.com/avielev/pixel-quest.git
+ls
+cd pixel-quest
+pwd
+ls
+git switch -c feature/player-menu
+git branch
+ls
+touch player-menu.txt
+ls
+vim player-menu.txt
+cat player-menu.txt
+git status
+git add player-menu.txt
+git status
+git commit -m "added player-menu file"
+git log
+git push --set-upstream origin feature/player-menu
+git switch main
+git branch
+git pull
+git log
+ls
+cat game.txt
+git branch
+git switch feature/player-menu
+git branch
+ls
+vim player-menu.txt
+cat player-menu.txt
+git status
+git add player-menu.txt
+git status
+git commit -m "changed player-menu"
+git log
+git push
+git log
+git switch main
+git branch
+git pull
+ls
+cat player-menu.txt
+touch settings.txt
+ls
+vim settings.txt
+cat settings.txt
+git status
+git add settings.txt
+git status
+git commit -m "added settings file"
+git pull
+ls
+vim settings.txt
+cat setting.txt
+git status
+git add settings.txt
+git status
+git commit -m "fixed merge conflict : to difficulty=balanced"
+git log
+git push
+git log
+
